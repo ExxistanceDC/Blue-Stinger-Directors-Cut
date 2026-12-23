@@ -140,6 +140,9 @@ If you find an issue, please [submit a new issue here](https://github.com/Exxist
 
 ## **Release Changelog**
 
+- **Version 1.0.2 (12/23/2026)**
+  - Fixed an issue with the opening cutscene playing at a lower framerate than the original.
+ 
 - **Version 1.0.1 (11/21/2026)**
   - Fixed an issue with USA camera mode where your character would not lock in place when using the L trigger to enter first-person mode.
   - Applied same functionality to dual analog mode (aka "FREE" camera).
